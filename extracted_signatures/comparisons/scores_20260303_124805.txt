@@ -1,0 +1,15 @@
+=== RESULTADOS DETALLADOS DE COMPARACIÓN ===
+
+Fecha: 20260303_124805
+Firma original: FIRMA.png
+Firma INE: INE.jpg
+
+SCORE GLOBAL: 13.30%
+CONCLUSIÓN: NO COINCIDEN
+
+SCORES POR MÉTODO:
+  • Estructural (SSIM): 0.0009665494914015647
+  • Características SIFT: 0.0
+  • Características ORB: 0.0
+  • Histogramas: 0.6638087782210363
+  • Contornos: 0
